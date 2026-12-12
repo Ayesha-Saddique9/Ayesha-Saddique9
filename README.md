@@ -1,219 +1,174 @@
-<div align="center">
+\<div align="center">
 
 # Ayesha Saddique
 
 ### MERN Stack Developer | AI-Powered Web Applications
 
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&pause=1200&color=67D6C4&center=true&vCenter=true&width=700&lines=Building+Full-Stack+MERN+Applications;Developing+Responsive+React+Interfaces;Designing+RESTful+APIs+with+Node.js;Integrating+Gemini+AI+into+Web+Applications" alt="Typing SVG"/>
-</p>
+\<p>
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=21&pause=1200&color=67D6C4&center=true&vCenter=true&width=700&lines=Building+Full-Stack+MERN+Applications;Developing+Responsive+React+Interfaces;Creating+RESTful+APIs+with+Node.js;Integrating+Gemini+AI+into+Web+Applications](https://readme-typing-svg.demolab.com?font=Inter\&weight=600\&size=21\&pause=1200\&color=67D6C4\&center=true\&vCenter=true\&width=700\&lines=Building+Full-Stack+MERN+Applications;Developing+Responsive+React+Interfaces;Creating+RESTful+APIs+with+Node.js;Integrating+Gemini+AI+into+Web+Applications)" alt="Typing SVG"/>
+\</p>
 
-<p>
-  <img src="https://img.shields.io/badge/Pattoki%2C%20Pakistan-111827?style=for-the-badge&logoColor=67D6C4" alt="Location" />
-  <img src="https://img.shields.io/badge/Open%20to%20Paid%20Internships-111827?style=for-the-badge&logoColor=67D6C4" alt="Open to Paid Internships" />
-  <img src="https://img.shields.io/badge/MERN%20%2B%20Gemini%20AI-111827?style=for-the-badge&logoColor=67D6C4" alt="MERN + AI" />
-</p>
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Pattoki%2C%20Pakistan-111827?style=for-the-badge&logo=googlemaps&logoColor=67D6C4](https://img.shields.io/badge/Pattoki%2C%20Pakistan-111827?style=for-the-badge\&logo=googlemaps\&logoColor=67D6C4)" alt="Location"/>
+&#x20; \<img src="[https://img.shields.io/badge/Open%20to-Paid%20Internships-111827?style=for-the-badge&logo=handshake&logoColor=67D6C4](https://img.shields.io/badge/Open%20to-Paid%20Internships-111827?style=for-the-badge\&logo=handshake\&logoColor=67D6C4)" alt="Internships"/>
+\</p>
 
-</div>
+\<p>
+&#x20; \<a href="[https://github.com/Ayesha-Saddique9](https://github.com/Ayesha-Saddique9)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
+&#x20; \</a>
+&#x20; \<a href="[https://linkedin.com/in/ayesha-saddique9](https://linkedin.com/in/ayesha-saddique9)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
+&#x20; \</a>
+&#x20; \<a href="mailto\:ayeshasaddique70\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>
+&#x20; \</a>
+\</p>
 
----
-
-<div align="center">
-  <img src="./building.png" width="100%" alt="Building in Public - Ayesha Saddique" />
-</div>
+\</div>
 
 ---
 
 ## 👩🏻‍💻 About Me
 
-I'm a **MERN Stack Developer** from **Pattoki, Pakistan**, passionate about building responsive, functional, and scalable web applications.
+I'm a **MERN Stack Developer** passionate about building responsive, functional, and AI-powered web applications.
 
-I work across the full stack — from reusable React components and clean UIs to secure REST APIs, JWT authentication, MongoDB databases, and AI-powered features using **Google Gemini AI**.
+I enjoy working across the frontend and backend, transforming ideas into complete applications using modern web technologies.
 
-- 🔭 Currently building **Recify** — AI-powered recipe sharing platform
-- ⚛️ Building responsive interfaces with **React.js & Tailwind CSS**
-- ⚙️ Building RESTful APIs with **Node.js & Express.js**
-- 🔐 Implementing JWT Auth, Protected Routes & bcrypt
-- 🤖 Exploring Generative AI & integrating **Gemini AI** into real products
-- 🎯 Looking for **Paid MERN Stack / Full-Stack Developer Internship**
-- 📍 Based in **Pattoki, Pakistan**
-- 📫 **[ayeshasaddique70@gmail.com](mailto:ayeshasaddique70@gmail.com)**
+- 🔭 Currently building **Recify**, an AI-powered recipe sharing platform.
+- ⚛️ Developing responsive interfaces with React.js.
+- ⚙️ Building RESTful APIs using Node.js and Express.js.
+- 🔐 Implementing JWT authentication and authorization.
+- 🤖 Exploring Generative AI and Gemini AI integration.
+- 🎯 Looking for paid MERN Stack / Full-Stack Developer internships.
 
----
-
-<div align="center">
-  <img src="./shipping.png" width="100%" alt="What I'm Shipping" />
-</div>
+📍 **Location:** Pattoki, Pakistan
+💼 **Availability:** Paid onsite internships in Lahore and paid remote opportunities.
 
 ---
 
 ## 🛠️ Tech Stack
 
-<div align="center">
+### Frontend Development
 
-### Frontend
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap,vite" alt="Frontend Technologies" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite](https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite)" alt="Frontend Technologies"/>
+\</p>
 
-### Backend & Database
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postman" alt="Backend Technologies" />
-</p>
+### Backend Development
 
-### AI, Tools & Services
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,npm,vercel" alt="Tools" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb](https://skillicons.dev/icons?i=nodejs,express,mongodb)" alt="Backend Technologies"/>
+\</p>
 
-</div>
+### Tools & Technologies
 
-**Frontend:** React.js · JavaScript (ES6+) · HTML5 · CSS3 · Tailwind CSS · Bootstrap · Vite
-**Backend:** Node.js · Express.js · MongoDB · Mongoose · REST APIs · JWT · bcrypt
-**AI & Services:** Google Gemini AI · Prompt Engineering · Cloudinary · Postman · Git · GitHub · Vercel
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,postman,vscode,figma,npm,vercel](https://skillicons.dev/icons?i=git,github,postman,vscode,figma,npm,vercel)" alt="Development Tools"/>
+\</p>
+
+**Additional Skills:** Mongoose, REST APIs, JWT, bcrypt, Cloudinary, Google Gemini AI, Prompt Engineering.
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🍲 1. Recify — AI-Powered Recipe Sharing Platform
+### 🍲 Recify — AI-Powered Recipe Sharing Platform
 
-**Full-Stack MERN Application with Generative AI Integration**
+**Full-Stack MERN Application with Gemini AI**
 
-Recify is a recipe management and sharing platform where users can discover, create, manage, and share recipes with a community of food lovers. It integrates Google Gemini AI to generate engaging recipe descriptions.
+A recipe sharing platform where users can discover, create, manage, and share recipes. Integrated Google Gemini AI to generate engaging recipe descriptions.
 
 **Key Features**
 
-- 🤖 **Gemini AI Integration:** Generate recipe descriptions using Gemini AI API
-- 🔐 **User Authentication:** Secure registration & login using JWT
-- 🛡️ **Protected Routes:** Restrict authorized actions to authenticated users
-- 📝 **Recipe Management:** Create, view, update & delete recipes
-- 🖼️ **Image Uploads:** Upload recipe images using Cloudinary
-- 🔎 **Recipe Search:** Search recipes by name
-- 🏷️ **Category Filtering:** Breakfast, Lunch, Dinner, Dessert, Snacks, Drinks & Vegetarian
-- 👨‍🍳 **My Recipes:** View & manage personal recipes
-- 📱 **Responsive Design:** Desktop, Tablet & Mobile
+- 🤖 Gemini AI-powered recipe description generation.
+- 🔐 JWT authentication and protected routes.
+- 📝 Complete recipe CRUD operations.
+- 🖼️ Image uploads using Cloudinary.
+- 🔎 Recipe search and category filtering.
+- 📱 Responsive user interface.
 
-**Technologies Used**
+**Tech Stack:** `React.js` `Node.js` `Express.js` `MongoDB` `Gemini AI` `Cloudinary` `JWT`
 
-`React.js` `Node.js` `Express.js` `MongoDB` `Mongoose` `JWT` `Cloudinary` `Gemini AI` `Tailwind CSS`
-
-<p>
-  <a href="https://github.com/Ayesha-Saddique9/Recify">
-    <img src="https://img.shields.io/badge/View%20Repository-111827?style=for-the-badge&logo=github&logoColor=67D6C4" alt="Recify Repository" />
-  </a>
-</p>
+\<p>
+&#x20; \<a href="[https://github.com/Ayesha-Saddique9/Recify](https://github.com/Ayesha-Saddique9/Recify)">
+&#x20;   \<img src="[https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="Recify Repository"/>
+&#x20; \</a>
+\</p>
 
 ---
 
-### 📝 2. NoteFlow — Full-Stack Notes Management Application
+### 📝 NoteFlow — Notes Management Application
 
 **Full-Stack MERN Application**
 
-NoteFlow is a secure notes app where users can create, organize, search, update & delete personal notes. JWT authentication ensures notes are linked to the correct user.
+A secure notes management application that allows users to create, view, update, delete, and search their personal notes.
 
 **Key Features**
 
-- 🔐 JWT Authentication with Protected Routes
-- 📝 Create, Read, Update & Delete Notes
-- 🔎 Search Functionality
-- 🛡️ User-Specific Data using Authenticated User ID
-- ⚡ RESTful APIs with Axios
-- 📱 Responsive UI with React + Tailwind CSS
+- 🔐 JWT-based user authentication.
+- 📝 Complete notes CRUD functionality.
+- 🔎 Notes search functionality.
+- 🛡️ User-specific notes management.
+- 📱 Responsive React interface.
 
-**Technologies Used**
+**Tech Stack:** `React.js` `Node.js` `Express.js` `MongoDB` `JWT` `Tailwind CSS`
 
-`React.js` `Node.js` `Express.js` `MongoDB` `Mongoose` `JWT` `Axios` `Tailwind CSS`
-
-<p>
-  <a href="https://github.com/Ayesha-Saddique9/NoteFlow-MERN-Application">
-    <img src="https://img.shields.io/badge/View%20Repository-111827?style=for-the-badge&logo=github&logoColor=67D6C4" alt="NoteFlow Repository" />
-  </a>
-</p>
+\<p>
+&#x20; \<a href="[https://github.com/Ayesha-Saddique9/NoteFlow-MERN-Application](https://github.com/Ayesha-Saddique9/NoteFlow-MERN-Application)">
+&#x20;   \<img src="[https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="NoteFlow Repository"/>
+&#x20; \</a>
+\</p>
 
 ---
 
-### 🔐 3. MERN Authentication System
+### 🔐 MERN Authentication System
 
-**Backend-Focused Authentication Application**
+**Backend-Focused Authentication Project**
 
-A backend-focused auth system demonstrating secure user authentication & authorization for MERN apps.
+A backend authentication system demonstrating secure user registration, login, password hashing, JWT authentication, and protected API routes.
 
 **Key Features**
 
-- 👤 User Registration & Login
-- 🔒 Password Hashing with bcryptjs
-- 🎟️ JWT Token Generation & Verification
-- 🛡️ Authentication Middleware & Protected Routes
-- 🗄️ MongoDB + Mongoose User Schema
+- 👤 User registration and login.
+- 🔒 Password hashing with bcryptjs.
+- 🎟️ JWT token generation and verification.
+- 🛡️ Authentication middleware.
+- ⚙️ Protected REST API endpoints.
 
-**Technologies Used**
+**Tech Stack:** `Node.js` `Express.js` `MongoDB` `Mongoose` `JWT` `bcryptjs`
 
-`Node.js` `Express.js` `MongoDB` `Mongoose` `JWT` `bcryptjs`
-
-<p>
-  <a href="https://github.com/Ayesha-Saddique9/mern-authentication">
-    <img src="https://img.shields.io/badge/View%20Repository-111827?style=for-the-badge&logo=github&logoColor=67D6C4" alt="Auth Repository" />
-  </a>
-</p>
-
----
-
-### 🛒 4. AyeshaMart — React E-Commerce Frontend
-
-**Responsive E-Commerce Interface**
-
-Product discovery app with search, filtering, sorting & global cart state.
-
-**Key Features**
-
-- 🛍️ Dynamic Product Data using FakeStoreAPI
-- 🔎 Product Search & Category Filtering
-- 💰 Price Sorting
-- 🛒 Global Cart State using Context API
-- 📱 Responsive UI with Tailwind CSS
-
-**Technologies Used**
-
-`React.js` `Vite` `Tailwind CSS` `Context API` `REST API`
-
-<p>
-  <a href="https://github.com/Ayesha-Saddique9/Ecommerce-AyeshaMart">
-    <img src="https://img.shields.io/badge/View%20Repository-111827?style=for-the-badge&logo=github&logoColor=67D6C4" alt="AyeshaMart Repository" />
-  </a>
-</p>
-
----
-
-## 🧩 Technical Skills
-
-<div align="center">
-
-| Category | Skills |
-| :--- | :--- |
-| **Frontend** | React.js · JavaScript · HTML · CSS · Tailwind CSS · Bootstrap |
-| **Backend** | Node.js · Express.js · REST APIs · JWT · bcrypt |
-| **Database** | MongoDB · Mongoose |
-| **AI** | Gemini AI · Prompt Engineering · Cloudinary |
-| **Tools** | Git · GitHub · Postman · VS Code · Figma · Vercel · npm |
-
-</div>
+\<p>
+&#x20; \<a href="[https://github.com/Ayesha-Saddique9/mern-authentication](https://github.com/Ayesha-Saddique9/mern-authentication)">
+&#x20;   \<img src="[https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="Authentication Repository"/>
+&#x20; \</a>
+\</p>
 
 ---
 
 ## 📊 GitHub Statistics
 
-<div align="center">
+\<div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Ayesha-Saddique9&show_icons=true&hide_border=true&bg_color=0B1220&title_color=67D6C4&icon_color=7AA2F7&text_color=CBD5E1&count_private=true&include_all_commits=true" alt="GitHub Statistics" />
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Ayesha-Saddique9&show_icons=true&hide_border=true&bg_color=0B1220&title_color=67D6C4&icon_color=67D6C4&text_color=CBD5E1](https://github-readme-stats.vercel.app/api?username=Ayesha-Saddique9\&show_icons=true\&hide_border=true\&bg_color=0B1220\&title_color=67D6C4\&icon_color=67D6C4\&text_color=CBD5E1)" alt="GitHub Statistics"/>
 
-<img height="180" src="https://streak-stats.demolab.com?user=Ayesha-Saddique9&hide_border=true&background=0B1220&ring=67D6C4&fire=67D6C4&currStreakLabel=67D6C4&sideLabels=94A3B8&currStreakNum=E5E7EB&sideNums=E5E7EB&dates=64748B" alt="GitHub Streak" />
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Ayesha-Saddique9&layout=compact&hide_border=true&bg_color=0B1220&title_color=67D6C4&text_color=CBD5E1](https://github-readme-stats.vercel.app/api/top-langs/?username=Ayesha-Saddique9\&layout=compact\&hide_border=true\&bg_color=0B1220\&title_color=67D6C4\&text_color=CBD5E1)" alt="Most Used Languages"/>
 
-<br/><br/>
+\<br/>\<br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ayesha-Saddique9&bg_color=0B1220&color=94A3B8&line=67D6C4&point=E5E7EB&area=true&hide_border=true" alt="Contribution Activity" />
+\<img width="70%" src="[https://streak-stats.demolab.com?user=Ayesha-Saddique9&hide_border=true&background=0B1220&ring=67D6C4&fire=67D6C4&currStreakLabel=67D6C4&sideLabels=94A3B8&currStreakNum=E5E7EB&sideNums=E5E7EB&dates=64748B](https://streak-stats.demolab.com?user=Ayesha-Saddique9\&hide_border=true\&background=0B1220\&ring=67D6C4\&fire=67D6C4\&currStreakLabel=67D6C4\&sideLabels=94A3B8\&currStreakNum=E5E7EB\&sideNums=E5E7EB\&dates=64748B)" alt="GitHub Streak"/>
 
-</div>
+\</div>
+
+---
+
+## 📈 Contribution Activity
+
+\<div align="center">
+
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Ayesha-Saddique9&bg_color=0B1220&color=CBD5E1&line=67D6C4&point=67D6C4&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Ayesha-Saddique9\&bg_color=0B1220\&color=CBD5E1\&line=67D6C4\&point=67D6C4\&area=true\&hide_border=true)" width="100%" alt="Contribution Graph"/>
+
+\</div>
 
 ---
 
@@ -221,34 +176,27 @@ Product discovery app with search, filtering, sorting & global cart state.
 
 I'm always interested in connecting with developers, learning from experienced engineers, and exploring opportunities to grow as a full-stack developer.
 
-<div align="center">
+\<div align="center">
 
-<a href="https://linkedin.com/in/ayesha-saddique9">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://github.com/Ayesha-Saddique9">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-<a href="mailto:ayeshasaddique70@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
+\<a href="[https://linkedin.com/in/ayesha-saddique9](https://linkedin.com/in/ayesha-saddique9)">   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/> \</a>
 
-<br/><br/>
+\<a href="[https://github.com/Ayesha-Saddique9](https://github.com/Ayesha-Saddique9)">   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/> \</a>
+
+\<a href="mailto\:ayeshasaddique70\@gmail.com">
+&#x20; \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>
+\</a>
+
+\<br/>\<br/>
 
 ### 💼 Open to Paid Internship Opportunities
 
-**Location:** Pattoki, Pakistan
-**Onsite:** Pattoki / Lahore, Pakistan
-**Remote:** Open to paid remote opportunities
+**Onsite:** Lahore, Pakistan
+**Remote:** Open to paid remote opportunities.
 
-<br/>
+\<br/>
 
 ### Building. Learning. Improving.
 
 *Turning ideas into functional web applications, one project at a time.*
 
-<br/>
-
-<sub>Thanks for visiting my profile.</sub>
-
-</div>
+\</div>
