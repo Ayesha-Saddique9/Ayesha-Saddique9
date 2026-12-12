@@ -2,19 +2,16 @@
 
 # Ayesha Saddique
 
-### MERN Stack Developer · React.js · Node.js · MongoDB
+### MERN Stack Developer | Building AI-Powered Web Applications
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&pause=1200&color=67D6C4&center=true&vCenter=true&width=680&lines=Building+full-stack+MERN+applications;React.js+%2B+Node.js+%2B+Express.js+%2B+MongoDB;REST+APIs+%2B+JWT+Authentication;Turning+ideas+into+clean%2C+functional+web+apps" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&pause=1200&color=67D6C4&center=true&vCenter=true&width=700&lines=Building+full-stack+MERN+applications;React.js+%2B+Node.js+%2B+Express.js+%2B+MongoDB;Integrating+Gemini+AI+into+real+products;Turning+ideas+into+clean%2C+scalable+web+apps" alt="Typing SVG" />
 </p>
 
 <p>
   <img src="https://img.shields.io/badge/Lahore%2C%20Pakistan-111827?style=for-the-badge&logoColor=67D6C4" alt="Location" />
-  <img src="https://img.shields.io/badge/Open%20to%20Paid%20Internships-111827?style=for-the-badge&logoColor=67D6C4" alt="Open to Paid Internships" />
-</p>
-
-<p>
-  <img src="https://komarev.com/ghpvc/?username=Ayesha-Saddique9&label=Profile%20Views&color=67D6C4&style=flat-square" alt="Profile Views" />
+  <img src="https://img.shields.io/badge/Open%20to%20Paid%20Internships-111827?style=for-the-badge&logoColor=67D6C4" alt="Open to Internships" />
+  <img src="https://img.shields.io/badge/MERN%20%2B%20Gemini%20AI-111827?style=for-the-badge&logoColor=67D6C4" alt="MERN + AI" />
 </p>
 
 </div>
@@ -23,17 +20,15 @@
 
 ## 👩🏻‍💻 About Me
 
-I'm a **MERN Stack Developer** focused on building responsive and practical full-stack web applications using **React.js, Node.js, Express.js, and MongoDB**.
+I'm a **MERN Stack Developer** building clean, scalable and AI-powered full-stack applications.
 
-I enjoy working across the stack — from designing reusable React components and handling API requests to building REST APIs, authentication flows, and database-driven applications.
+I work across the stack — from reusable React components and responsive UIs to secure REST APIs, JWT authentication and MongoDB architecture. Recently focused on integrating **Google Gemini AI** into real products to solve real user problems.
 
-* 🔭 Building full-stack applications with **React.js, Node.js, Express.js & MongoDB**
-* 🔐 Working with **JWT authentication, protected routes & secure password hashing**
-* ⚛️ Strengthening my knowledge of **React Hooks, state management & frontend architecture**
-* 🛠️ Practicing **REST API development, backend architecture & clean code**
+* 🔭 Currently building **Recify** — AI-powered recipe platform with Gemini AI
+* 🔐 Strong in **JWT Auth, Protected Routes, REST APIs & Database Design**
+* 🤖 Exploring **AI Integration, Prompt Engineering & AI-powered features**
 * 🎯 Looking for a **Paid MERN Stack / Full-Stack Developer Internship**
 * 📍 Based in **Lahore, Pakistan**
-* 📫 **[ayeshasaddique70@gmail.com](mailto:ayeshasaddique70@gmail.com)**
 
 ---
 
@@ -41,23 +36,13 @@ I enjoy working across the stack — from designing reusable React components an
 
 <div align="center">
 
-### Frontend
-
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap,vite" alt="Frontend Technologies" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite,nodejs,express,mongodb,postman,git,github,vscode,figma,npm,vercel" alt="Tech Stack" />
 </p>
 
-### Backend & Database
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postman" alt="Backend Technologies" />
-</p>
-
-### Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,npm,vercel" alt="Development Tools" />
-</p>
+**Frontend:** React.js · JavaScript · Tailwind CSS · HTML · CSS
+**Backend:** Node.js · Express.js · MongoDB · Mongoose · REST APIs
+**AI & Tools:** Gemini AI · Cloudinary · JWT · bcrypt · Postman · Git · Vercel
 
 </div>
 
@@ -65,26 +50,33 @@ I enjoy working across the stack — from designing reusable React components an
 
 ## 🚀 Featured Projects
 
-### 📝 NoteFlow
+### 🍲 Recify — AI-Powered Recipe Sharing Platform ⭐ *Featured*
 
-**Full-Stack MERN Notes Application**
+**Full-Stack MERN + Gemini AI Application**
 
-A responsive notes application with user authentication and user-specific CRUD functionality.
+Users can discover, create and share recipes — with AI-generated engaging descriptions using Google Gemini AI.
 
-**Highlights**
+* 🤖 **Gemini AI** generates recipe descriptions from user input
+* 🔐 JWT Authentication + Protected Routes
+* 🖼️ Image Uploads with **Cloudinary**
+* 🔎 Search + Category Filtering (Breakfast, Lunch, Dinner, Dessert & more)
+* 📱 Fully Responsive for Mobile, Tablet & Desktop
 
-* JWT-based authentication with protected routes
-* Secure password hashing
-* Create, read, update and delete notes
-* User-specific notes using authenticated user IDs
-* Search functionality
-* Form validation with React Hook Form + Zod
-* REST API integration using Axios
-* Responsive interface built with React + Tailwind CSS
+**Stack:** `React.js` `Node.js` `Express.js` `MongoDB` `Gemini AI` `Cloudinary` `JWT` `Tailwind CSS`
 
-**Stack**
+<p>
+  <a href="https://github.com/Ayesha-Saddique9/Recify">
+    <img src="https://img.shields.io/badge/View%20Repository-111827?style=for-the-badge&logo=github&logoColor=67D6C4" alt="Recify Repository" />
+  </a>
+</p>
 
-`React.js` `Node.js` `Express.js` `MongoDB` `JWT` `Axios` `Tailwind CSS`
+---
+
+### 📝 NoteFlow — Full-Stack Notes Application
+
+Secure notes app with user-specific CRUD, JWT auth and search.
+
+**Stack:** `React.js` `Node.js` `Express.js` `MongoDB` `JWT` `Tailwind CSS`
 
 <p>
   <a href="https://github.com/Ayesha-Saddique9/NoteFlow-MERN-Application">
@@ -96,116 +88,29 @@ A responsive notes application with user authentication and user-specific CRUD f
 
 ### 🔐 MERN Authentication System
 
-**JWT Authentication & Protected API**
+Backend-focused JWT auth system with bcrypt, middleware & protected APIs.
 
-A backend-focused authentication project demonstrating the core concepts required for secure MERN applications.
-
-**Highlights**
-
-* User registration and login
-* Password hashing with bcrypt
-* JWT token generation and verification
-* Protected routes with custom middleware
-* MongoDB + Mongoose user schema
-* Authentication-based API access
-
-**Stack**
-
-`Node.js` `Express.js` `MongoDB` `Mongoose` `JWT` `bcryptjs`
+**Stack:** `Node.js` `Express.js` `MongoDB` `JWT` `bcryptjs`
 
 <p>
   <a href="https://github.com/Ayesha-Saddique9/mern-authentication">
-    <img src="https://img.shields.io/badge/View%20Repository-111827?style=for-the-badge&logo=github&logoColor=67D6C4" alt="Authentication Repository" />
+    <img src="https://img.shields.io/badge/View%20Repository-111827?style=for-the-badge&logo=github&logoColor=67D6C4" alt="Auth Repository" />
   </a>
 </p>
 
 ---
 
-### 🛒 AyeshaMart
+### 🛒 AyeshaMart — React E-Commerce Frontend
 
-**React E-Commerce Frontend**
+Product discovery with search, filtering, sorting & global cart with Context API.
 
-A responsive e-commerce interface focused on product discovery, filtering and global cart state management.
-
-**Highlights**
-
-* Dynamic product data using FakeStoreAPI
-* Product search
-* Category filtering
-* Price sorting
-* Global cart state using Context API
-* Responsive UI with Tailwind CSS
-
-**Stack**
-
-`React.js` `Vite` `Tailwind CSS` `Context API` `REST API`
+**Stack:** `React.js` `Vite` `Tailwind CSS` `Context API` `REST API`
 
 <p>
   <a href="https://github.com/Ayesha-Saddique9/Ecommerce-AyeshaMart">
     <img src="https://img.shields.io/badge/View%20Repository-111827?style=for-the-badge&logo=github&logoColor=67D6C4" alt="AyeshaMart Repository" />
   </a>
 </p>
-
----
-
-### 🎬 Movie Finder
-
-**React Movie Search Application**
-
-A responsive movie discovery application using the OMDB REST API.
-
-**Highlights**
-
-* Movie search using OMDB API
-* Detailed movie information
-* Interactive information modals
-* Loading and error states
-* Responsive mobile-first interface
-
-**Stack**
-
-`React.js` `Tailwind CSS` `REST API` `OMDB API`
-
-<p>
-  <a href="https://github.com/Ayesha-Saddique9/React-Movie-Finder">
-    <img src="https://img.shields.io/badge/View%20Repository-111827?style=for-the-badge&logo=github&logoColor=67D6C4" alt="Movie Finder Repository" />
-  </a>
-</p>
-
----
-
-## 🧩 Technical Skills
-
-<div align="center">
-
-<table>
-  <tr>
-    <td><strong>Frontend</strong></td>
-    <td>React.js · JavaScript · HTML · CSS · Tailwind CSS</td>
-  </tr>
-  <tr>
-    <td><strong>Backend</strong></td>
-    <td>Node.js · Express.js · REST APIs</td>
-  </tr>
-  <tr>
-    <td><strong>Database</strong></td>
-    <td>MongoDB · Mongoose</td>
-  </tr>
-  <tr>
-    <td><strong>Authentication</strong></td>
-    <td>JWT · bcrypt · Protected Routes</td>
-  </tr>
-  <tr>
-    <td><strong>Tools</strong></td>
-    <td>Git · GitHub · Postman · VS Code</td>
-  </tr>
-  <tr>
-    <td><strong>Build Tools</strong></td>
-    <td>Vite · npm</td>
-  </tr>
-</table>
-
-</div>
 
 ---
 
@@ -218,16 +123,6 @@ A responsive movie discovery application using the OMDB REST API.
 <img height="180" src="https://streak-stats.demolab.com?user=Ayesha-Saddique9&hide_border=true&background=0B1220&ring=67D6C4&fire=67D6C4&currStreakLabel=67D6C4&sideLabels=94A3B8&currStreakNum=E5E7EB&sideNums=E5E7EB&dates=64748B" alt="GitHub Streak" />
 
 <br/><br/>
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayesha-Saddique9&layout=compact&hide_border=true&bg_color=0B1220&title_color=67D6C4&text_color=CBD5E1&langs_count=6" alt="Top Languages" />
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ayesha-Saddique9&bg_color=0B1220&color=94A3B8&line=67D6C4&point=E5E7EB&area=true&hide_border=true" alt="Contribution Activity" />
 
@@ -242,27 +137,17 @@ A responsive movie discovery application using the OMDB REST API.
 <a href="https://linkedin.com/in/ayesha-saddique9">
   <img src="https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge&logo=linkedin&logoColor=67D6C4" alt="LinkedIn" />
 </a>
-
 <a href="https://github.com/Ayesha-Saddique9">
   <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=67D6C4" alt="GitHub" />
 </a>
-
 <a href="mailto:ayeshasaddique70@gmail.com">
   <img src="https://img.shields.io/badge/Email-111827?style=for-the-badge&logo=gmail&logoColor=67D6C4" alt="Email" />
 </a>
 
-</div>
-
----
-
-<div align="center">
+<br/><br/>
 
 ### Building. Learning. Improving.
 
 **Open to paid MERN Stack internship opportunities and meaningful collaborations.**
-
-<br/>
-
-<sub>Thanks for visiting my profile.</sub>
 
 </div>
